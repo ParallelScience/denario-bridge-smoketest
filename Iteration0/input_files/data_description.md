@@ -1,0 +1,1 @@
+Mock dataset: 100 rows of damped harmonic oscillator measurements (time, amplitude). For Python bridge smoke test only.
